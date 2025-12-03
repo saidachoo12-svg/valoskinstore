@@ -1,0 +1,77 @@
+body {
+    background: #111;
+    font-family: Arial, sans-serif;
+    color: white;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.option-box {
+    background: #181818;
+    padding: 40px;
+    width: 420px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(255, 71, 87, 0.3);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 5px;
+    color: #ff4757;
+}
+
+.subtitle {
+    text-align: center;
+    color: #aaa;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.info-box {
+    background: #222;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+.input-field,
+.input-file {
+    width: 100%;
+    padding: 12px;
+    background: #2a2a2a;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.input-field:focus {
+    outline: 2px solid #ff4757;
+}
+
+.done-btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 12px;
+    background: #1e90ff;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 10px;
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.done-btn:hover {
+    background: #1676d8;
+}

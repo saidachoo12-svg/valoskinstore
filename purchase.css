@@ -1,0 +1,49 @@
+body {
+    background: #111;
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+}
+.purchase-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 30px;
+    background: #1e90ff;
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.purchase-btn:hover {
+    background: #1676d8;
+}
+.purchase-box {
+    margin: 100px auto;
+    padding: 40px;
+    background: #181818;
+    width: 400px;
+    border-radius: 12px;
+}
+
+.confirm-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 30px;
+    background: #ff4757;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.confirm-btn:hover {
+    background: #ff2e40;
+}
+
+.instruction {
+    color: #bbb;
+    margin-top: 20px;
+}
+

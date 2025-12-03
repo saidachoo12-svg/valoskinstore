@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Payment Method</title>
+    <link rel="stylesheet" href="payment.css">
+</head>
+
+<body>
+
+    <div class="payment-box">
+        <h1>Select Payment Method</h1>
+        <p class="subtitle">Choose how you want to pay for your purchase.</p>
+
+        <form id="paymentForm">
+
+            <label class="option">
+                <input type="radio" name="payment" value="bank" required>
+                <span class="custom-radio"></span>
+                Bank Transfer
+            </label>
+
+            <label class="option">
+                <input type="radio" name="payment" value="ewallet">
+                <span class="custom-radio"></span>
+                E-Wallet (GCash / PayMaya)
+            </label>
+
+            <label class="option">
+                <input type="radio" name="payment" value="vp">
+                <span class="custom-radio"></span>
+                Valorant Points
+            </label>
+
+            <button type="submit" class="proceed-btn">Proceed</button>
+
+        </form>
+    </div>
+
+    <script>
+        document.getElementById("paymentForm").addEventListener("submit", function(e) {
+            e.preventDefault();
+            let selected = document.querySelector('input[name="payment"]:checked').value;
+
+            if (selected === "bank") {
+                window.location.href = "bank.html";
+            } else if (selected === "ewallet") {
+                window.location.href = "wallet.html";
+            } else if (selected === "vp") {
+                window.location.href = "point.html";
+            }
+        });
+    </script>
+
+</body>
+</html>

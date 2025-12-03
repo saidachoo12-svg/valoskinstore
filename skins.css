@@ -1,0 +1,65 @@
+body {
+    background: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    text-align: center;
+}
+
+.skin-page {
+    padding: 40px 20px;
+}
+
+.skin-img {
+    width: 450px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.price {
+    color: #ff4757;
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.description {
+    color: #ccc;
+    font-size: 18px;
+    max-width: 600px;
+    margin: 0 auto 30px;
+}
+
+.buy-now {
+    display: inline-block;
+    padding: 12px 30px;
+    background: #ff4757;
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.buy-now:hover {
+    background: #ff2f45;
+}
+.purchase-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 30px;
+    background: #1e90ff;
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.purchase-btn:hover {
+    background: #1676d8;
+}
